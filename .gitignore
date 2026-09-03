@@ -1,0 +1,49 @@
+# Dependencies
+node_modules
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Builds
+dist
+build
+.next
+coverage
+
+# Docker volumes
+infra/docker/volumes/
+**/volumes/
+
+# OS / Editor
+.DS_Store
+.vscode
+
+# ==========================================
+# Local project files - do not version
+# ==========================================
+
+# Runtime uploads
+apps/api/uploads/
+
+# Local backups
+backups/
+
+# Temporary / backup files
+*.bak
+*.bak-*
+*.save
+*.save.*
+*~
+
+# Generated reports and test documents
+*.xlsx
+documento_prueba_upload.pdf
+
+# Local AI assistant configuration
+.claude/settings.local.json
+
+# Accidental local command artifacts
+infra/docker/app@1.0.0
+infra/docker/ts-node-dev
